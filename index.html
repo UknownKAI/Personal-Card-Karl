@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karl Karl</title>
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Lava animated background -->
+  <div class="lava-container" aria-hidden="true">
+    <div class="lava-blob b1"></div>
+    <div class="lava-blob b2"></div>
+    <div class="lava-blob b3"></div>
+    <div class="lava-blob b4"></div>
+    <div class="lava-blob b5"></div>
+  </div>
+
+  <!-- Main card -->
+  <div class="card">
+    
+    <!-- Top section with avatar and name -->
+    <div class="top">
+      <div class="avatar">
+        <img src="Photo/Karl.jpg" alt="Profile picture">
+      </div>
+      <div class="personal-info">
+        <h1>Karl Bonggolto</h1>
+        <p class="subtitle">BSCPE 2-1</p>
+      </div>
+    </div>
+
+    <!-- Contact and school info -->
+    <div class="info">
+      <p><strong>Phone:</strong> 09065984498</p>
+      <p><strong>School:</strong> Polytechnic University of the Philippines - BC</p>
+    </div>
+
+    <!-- Social media links -->
+    <div class="social-links">
+      
+      <!-- Facebook -->
+      <a href="https://www.facebook.com/share/17QCNUaEmZ/" target="_blank" class="fb" aria-label="Facebook">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" width="20" height="20" fill="white">
+          <path d="M279.14 288l14.22-92.66h-88.91V127.62c0-25.35 12.42-50.06 52.24-50.06H295V6.26S273.91 0 252.36 0c-73.22 0-121.36 44.38-121.36 124.72v70.62H64v92.66h66.99V512h100.2V288z"/>
+        </svg>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=h8zo4kx" target="_blank" class="ig" aria-label="Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="20" height="20" fill="white">
+          <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9 114.9-51.3 114.9-114.9S287.7 141 224.1 141zm0 189.6c-41.2 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.5 74.7-74.7 74.7zm146.4-194.3c0 14.9-12.1 27-27 27-14.9 0-27-12.1-27-27 s12.1-27 27-27 27 12.1 27 27zm76.1 27.2c-.5-35.3-9.8-66.7-35.6-92.4C385.4 35.6 354 26.3 318.7 25.8c-35.4-.5-141.4-.5-176.8 0-35.3.5-66.7 9.8-92.4 35.6C24 87.6 14.7 119 14.2 154.3c-.5 35.4-.5 141.4 0 176.8.5 35.3 9.8 66.7 35.6 92.4C87.6 488 119 497.3 154.3 497.8c35.4.5 141.4.5 176.8 0 35.3-.5 66.7-9.8 92.4-35.6 25.8-25.7 35.1-57.1 35.6-92.4.5-35.4.5-141.4 0-176.8z"/>
+        </svg>
+      </a>
+
+    </div>
+
+    <!-- Button to view image -->
+    <div class="show-image">
+      <button onclick="openImage()">COR</button>
+    </div>
+
+  </div>
+
+  <!-- JS function to open image in new tab -->
+  <script>
+    function openImage() {
+      // Open the COR image in a new tab
+      window.open("Photo/COR.jpg", "_blank");
+    }
+  </script>
+
+</body>
+</html>
